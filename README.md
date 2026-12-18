@@ -96,6 +96,8 @@
 * [DALL·E（ChatGPT 内）](https://openai.com/dall-e) — 与对话式编辑结合紧密，适合“边聊边改”的出图流程。
 * [Ideogram](https://ideogram.ai/) — 擅长生成带**清晰文字/排版**的图片（Logo、海报、标题图等）。
 * [Adobe Firefly](https://www.adobe.com/products/firefly.html) — 与 Adobe 生态协同好，适合偏商业设计工作流与多工具联动。
+* [漫页AI](https://manye.cc) — 在线小说转漫画工作台，提供 366 款原创漫画画风，支持角色定妆锁定、8 字段分镜、单页重绘与 ZIP/长图导出，新注册送体验积分并提供免登录免费教程及 MIT 开源分镜工具包。
+
 
 **开源/本地工作流（可自部署，控制更细）**
 
