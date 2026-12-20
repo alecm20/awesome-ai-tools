@@ -69,6 +69,7 @@
 * [Otter](https://otter.ai/) — 会议录音、实时转写与摘要，适合日常会议纪要与行动项提取。
 * [Fireflies.ai](https://fireflies.ai/) — 会议记录、搜索与自动摘要，集成能力强，适合多会议平台与知识沉淀。
 * [Notta](https://www.notta.ai/) — 多语言转写与摘要，适合访谈、课程、会议录音整理。
+* [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ---
 
