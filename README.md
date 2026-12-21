@@ -148,6 +148,7 @@
 * [Coze](https://www.coze.com/) — Bot/Agent 搭建与多渠道发布平台，上手快，适合偏“产品化交付”场景。
 * [LlamaIndex](https://www.llamaindex.ai/) — RAG 连接数据源、构建索引与评测的常用框架组件。
 * [LangChain](https://www.langchain.com/) — 生态最完整的 LLM 应用开发框架之一，组件多、集成广。
+* [AI Panel](https://github.com/ai-dashboad/ai-panel) — 开源自托管 AI API 网关 / Token 中转站系统，Go + React，MIT 协议；兼容 OpenAI 与 Anthropic 并支持跨协议转换，提供多上游密钥池与自动故障转移、限流和预付费按量计费。
 
 ---
 
